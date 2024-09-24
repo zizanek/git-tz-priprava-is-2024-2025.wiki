@@ -15,8 +15,19 @@ Welcome to the git-tz-priprava-is-2024-2025 wiki!
 - `git config user.name`
 - `git config user.email`
 
-###Nastavení vaší identifikace pro commity na školních počítačích:
+### Nastavení vaší identifikace pro commity na školních počítačích:
 - `git config user.name "Jméno Příjmení"`
 - `git config user.email "jmeno.prijmeni@tul.cz"`
 
+### Zrušení identifikace (platí jen pro aktuální projekt) 
+- `git config --unset user.name`
+- `git config --unset user.email`  
+
+### Zrušení identifikace  (platí pro všechny projekty na počítači ) 
+- `git config --global --unset user.name`
+- `git config --global --unset user.email`  
+
+
+`git config --global --replace-all user.name "Jméno Příjmení"`
+`git config --global --replace-all user.email "jmeno.prijmeni@tul.cz"`
 
