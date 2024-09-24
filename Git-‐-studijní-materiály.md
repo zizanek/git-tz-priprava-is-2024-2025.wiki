@@ -28,6 +28,6 @@ Welcome to the git-tz-priprava-is-2024-2025 wiki!
 - `git config --global --unset user.email`  
 
 
-`git config --global --replace-all user.name "Jméno Příjmení"`
-`git config --global --replace-all user.email "jmeno.prijmeni@tul.cz"`
+- `git config --global --replace-all user.name "Jméno Příjmení"`
+- `git config --global --replace-all user.email "jmeno.prijmeni@tul.cz"`
 
