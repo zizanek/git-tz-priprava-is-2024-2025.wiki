@@ -27,7 +27,7 @@ Welcome to the git-tz-priprava-is-2024-2025 wiki!
 - `git config --global --unset user.name`
 - `git config --global --unset user.email`  
 
-
+### Tento příkaz zajistí, že jméno uvedené v globální konfiguraci bude jednotné a případné duplikáty či stará jména budou odstraněna a nahrazena novým jménem
 - `git config --global --replace-all user.name "Jméno Příjmení"`
 - `git config --global --replace-all user.email "jmeno.prijmeni@tul.cz"`
 
