@@ -10,7 +10,8 @@ Welcome to the git-tz-priprava-is-2024-2025 wiki!
 - `git pull`
 
 ## Identifikace pro Git:
-Ověření, jak je to nastaveno aktuálně:
-`git config user.name`
-`git config user.emai`l
+
+### Ověření, jak je to nastaveno aktuálně:
+- `git config user.name`
+- `git config user.email`
 
