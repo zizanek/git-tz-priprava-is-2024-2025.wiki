@@ -15,3 +15,8 @@ Welcome to the git-tz-priprava-is-2024-2025 wiki!
 - `git config user.name`
 - `git config user.email`
 
+###Nastavení vaší identifikace pro commity na školních počítačích:
+- `git config user.name "Jméno Příjmení"`
+- `git config user.email "jmeno.prijmeni@tul.cz"`
+
+
