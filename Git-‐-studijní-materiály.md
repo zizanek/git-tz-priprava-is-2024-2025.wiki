@@ -42,5 +42,10 @@ Welcome to the git-tz-priprava-is-2024-2025 wiki!
 **mělo by pomoci spustit ve Windows `Správce pověření ` > `Přihlašovací údaje systému Windows` > podívat se do sekce `Obecné přihlašovací údaje` > případně odebrat `GitHub - https://api.github.com/Osoba2` (pokud ho tam vidíme)**
 
 
+### ověření napojení na REPO
+- ověření vzdáleného repozitáře (origin): `git remote -v`
+- simulace **push**: `git push --dry-run`
+
+
 
 
